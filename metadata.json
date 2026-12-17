@@ -1,0 +1,6 @@
+{
+  "name": "RupeeFlow",
+  "description": "Personal daily expense tracker, custom categories, bank debit logs, cashflow diagrams, category analytics, and budget limits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
